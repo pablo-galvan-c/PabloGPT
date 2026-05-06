@@ -1,0 +1,21 @@
+collections:
+- name: esn_upc_ri
+  description: "Regimen Interno de ESN UPC Barcelona, describiendo la normativa interna\
+    \ de la secci\xC3\xB3n. Este documento est\xC3\xA1 en espa\xC3\xB1ol, por lo que\
+    \ las consultas deben hacerse en espa\xC3\xB1ol. Revisi\xC3\xB3n de diciembre\
+    \ de 2025."
+  source_files:
+  - "R\xC9GIMEN INTERNO ESN UPC Barcelona 12_2025.pdf"
+  vector_size: 384
+  total_chunks: 31
+  created_at: '2026-04-16T01:49:14.804507Z'
+- name: esn_upc_estatuts
+  description: "Estatuts d'ESN UPC Barcelona, que descriuen els Estatuts pels quals\
+    \ es regeix la normativa fundamental de la secci\xF3. Aquest document est\xE0\
+    \ en catal\xE0, de forma que les consultes s'hauran de fer en catal\xE0. Revisi\xF3\
+    \ del 2020."
+  source_files:
+  - Estatuts ESN UPC Barcelona 2020 .pdf
+  vector_size: 384
+  total_chunks: 16
+  created_at: '2026-04-16T18:50:12.830695Z'
